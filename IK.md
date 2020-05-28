@@ -5,7 +5,7 @@
 # まず試してみる
 
 1. 適当なプロジェクトに [Unity-chan!](https://assetstore.unity.com/packages/3d/characters/unity-chan-model-18705) をインポートする（AutoBlink.cs のエラーが出る行はコメントアウトして対応する）
-2. さらに IK_UnityChanWithButterfly.unitypackage をインポートする
+2. さらに [IK_UnityChanWithButterfly.unitypackage](https://github.com/dsuz/unity-game-dev2-1st-term-2020/raw/master/UnityPackages/IK_UnityChanWithButterfly.unitypackage) をインポートする
 3. シーン Assets/_IK_UnityChanWithButterfly/UnityChanPushesCube を開く
 4. 実行する
    - 蝶が Unity ちゃんの周りを回り、それを Unity-chan が見まわしていれば期待する動作です
@@ -21,7 +21,7 @@
 
 # 続いて試してみる
 
-1. 追加で IK_UnityChanPushesCube.unitypackage  をインポートする
+1. 追加で [IK_UnityChanPushesCube.unitypackage](https://github.com/dsuz/unity-game-dev2-1st-term-2020/raw/master/UnityPackages/IK_UnityChanPushesCube.unitypackage)  をインポートする
 3. シーン Assets/_IK_UnityChanPushesCube/UnityChanPushesCube を開く
 4. 画面内のキャラクターに設定されている Animator Controller に対して以下の設定をして、IK を渡すようにする
    - ![](https://user-images.githubusercontent.com/4126881/70729365-6f460f00-1d46-11ea-9678-8e1bfa0832de.png)
