@@ -5,10 +5,12 @@
 # まず試してみる
 
 1. 適当なプロジェクトに [Unity-chan!](https://assetstore.unity.com/packages/3d/characters/unity-chan-model-18705) をインポートする（AutoBlink.cs のエラーが出る行はコメントアウトして対応する）
+1. PackageManager から Cinemachine をプロジェクトにインポートする
 2. さらに [IK_UnityChanWithButterfly.unitypackage](https://github.com/dsuz/unity-game-dev2-1st-term-2020/raw/master/UnityPackages/IK_UnityChanWithButterfly.unitypackage) をインポートする
 3. シーン Assets/_IK_UnityChanWithButterfly/UnityChanPushesCube を開く
 4. 実行する
    - 蝶が Unity ちゃんの周りを回り、それを Unity-chan が見まわしていれば期待する動作です
+   - 蝶を回すために Cinemachine の Dolly Cart という機能を使っています
 
 # IK の仕組み（その１）
 
