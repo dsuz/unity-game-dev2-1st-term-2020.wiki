@@ -1,5 +1,6 @@
 - [[IK]]
-- [[Cinemachine 1]]
+- Cinemachine 入門
+    - [自動的にキャラクターを追いかけるカメラを作る (2D/3D)](http://bboydaisuke.wp.xdomain.jp/post-308/)
 - [[Cinemachine 2]]
 - [[Timeline]]
 - [[データ保存 1（ローカル）]]
