@@ -2,7 +2,10 @@
 - Cinemachine 入門
     - [自動的にキャラクターを追いかけるカメラを作る (2D/3D)](http://bboydaisuke.wp.xdomain.jp/post-308/)
     - [FPS カメラを作る](http://bboydaisuke.wp.xdomain.jp/post-313/)
-- [[Cinemachine 2]]
+- Cinemachine 2
+    - [仮想カメラを切り替える](http://bboydaisuke.wp.xdomain.jp/2020/06/12/post-331/)
+    - [Freelook Camera を使う](http://bboydaisuke.wp.xdomain.jp/2020/06/12/post-339/)
+
 - [[Timeline]]
 - [[データ保存 1（ローカル）]]
 - [[音響効果 (AudioMixer)]]
