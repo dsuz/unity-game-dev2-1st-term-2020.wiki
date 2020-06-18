@@ -1,11 +1,10 @@
 - [[IK]]
-- Cinemachine 入門
+- Cinemachine 入門 1
     - [自動的にキャラクターを追いかけるカメラを作る (2D/3D)](http://bboydaisuke.wp.xdomain.jp/post-308/)
     - [FPS カメラを作る](http://bboydaisuke.wp.xdomain.jp/post-313/)
-- Cinemachine 2
+- Cinemachine 入門 2
     - [仮想カメラを切り替える](http://bboydaisuke.wp.xdomain.jp/2020/06/12/post-331/)
     - [Freelook Camera を使う](http://bboydaisuke.wp.xdomain.jp/2020/06/12/post-339/)
-
 - [Timeline を活用する](http://bboydaisuke.wp.xdomain.jp/2020/06/19/post-345/)
     - [以前の Timeline](https://github.com/dsuz/unity-game-dev1-3d-2019/wiki/4th-term-4th-week) の続きです
 - [[データ保存 1（ローカル）]]
