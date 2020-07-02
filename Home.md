@@ -8,7 +8,7 @@
 - [Timeline を活用する](http://bboydaisuke.wp.xdomain.jp/2020/06/19/post-345/)
     - [以前の Timeline](https://github.com/dsuz/unity-game-dev1-3d-2019/wiki/4th-term-4th-week) の続きです
 - [音響効果 (AudioMixer)](http://bboydaisuke.wp.xdomain.jp/post-363/)
-- [[データ保存 1（ローカル）]]
+- [データ保存 1（ローカル）](https://github.com/dsuz/2019-1st-term-game-development-3/wiki/1st-week)
 - [[データ保存 2（サーバー）]]
 - [[UI 1 (Basic)]]
 - [[UI 2 (Animation etc.)]]
