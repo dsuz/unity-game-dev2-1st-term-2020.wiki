@@ -10,5 +10,6 @@
 - [音響効果 (AudioMixer)](http://bboydaisuke.wp.xdomain.jp/post-363/)
 - [データ保存 1（ローカル）](https://github.com/dsuz/2019-1st-term-game-development-3/wiki/1st-week)
 - [[データ保存 2（サーバー）]]
+- [C# プログラミング ざっくり復習](https://github.com/dsuz/unity_csharp/wiki)
 - [[UI 1 (Basic)]]
 - [[UI 2 (Animation etc.)]]
