@@ -13,5 +13,9 @@
 - [C# プログラミング ざっくり復習](https://github.com/dsuz/unity_csharp/wiki)
 - [Particle System A](https://github.com/dsuz/unity-game-dev1-3d-2019/wiki/4th-term-1st-week)
 - [Particle System B](https://github.com/dsuz/3rd-term-3d-game/wiki/11th-week)
-- [[UI 1 (Basic)]]
-- [[UI 2 (Animation etc.)]]
+- [ネットワーク1 - Photon のセットアップと実行](https://github.com/dsuz/network-game-dev-1st-term-2020/wiki/1st-term-1st-week)
+- [ネットワーク2 - Transform とアニメーションを同期する](https://github.com/dsuz/network-game-dev-1st-term-2020/wiki/1st-term-2nd-week)
+- [ネットワーク3 - Rigidbody を同期する](https://github.com/dsuz/network-game-dev-1st-term-2020/wiki/1st-term-3rd-week)
+- [ネットワーク4 - プレイヤーを区別する](https://github.com/dsuz/network-game-dev-1st-term-2020/wiki/1st-term-4th-week)
+- [ネットワーク5 - RPC（リモートの関数呼び出し）](https://github.com/dsuz/network-game-dev-1st-term-2020/wiki/1st-term-5th-week)
+- [ネットワーク6 - Event を使って他のクライアントへ通知する](https://github.com/dsuz/network-game-dev-1st-term-2020/wiki/1st-term-6th-week)
